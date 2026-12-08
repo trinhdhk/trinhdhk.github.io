@@ -1,4 +1,4 @@
-generated_at: '2026-12-01T04:19:30Z'
+generated_at: '2026-12-08T03:14:33Z'
 items:
 - title: 'Xpert MTB/RIF Ultra versus Xpert MTB/RIF for the diagnosis of tuberculous
     meningitis: a prospective, randomised, diagnostic accuracy study'
@@ -30,6 +30,7 @@ items:
   url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8VPRg4kAAAAJ&citation_for_view=8VPRg4kAAAAJ:Y0pCki6q_DkC
   sources:
   - Scholar
+  - OpenAlex
   - SemanticScholar
 - title: 'Effectiveness of continuous endotracheal cuff pressure control for the prevention
     of ventilator-associated respiratory infections: an open-label randomized, controlled

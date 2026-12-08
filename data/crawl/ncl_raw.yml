@@ -380,12 +380,10 @@ body: "<!DOCTYPE html>\r\n<html id=\"nav-close\" lang=\"en\" xml:lang=\"en\" xml
   Vacancies at Newcastle University</span></a>\r\n</li><li class=\"footerListItem\">\r\n
   \   <a class=\"footerLink\" href=\"https://www.ncl.ac.uk/who-we-are/contact/maps/\"><span>Maps
   & Directions</span></a>\r\n</li><li class=\"footerListItem\">\r\n    <a class=\"footerLink\"
-  href=\"https://www.ncl.ac.uk/sitemap/\"><span>University Site Index</span></a>\r\n</li><li
-  class=\"footerListItem\">\r\n    <a class=\"footerLink\" href=\"https://www.ncl.ac.uk/foi/\"><span>Freedom
-  of Information</span></a>\r\n</li>\r\n                </ul>\r\n            </div>\r\n\r\n
-  \           <div class=\"footerColumn\">\r\n                <ul class=\"footerList\">\r\n
-  \                   <li class=\"footerListItem\">\r\n    <a class=\"footerLink\"
-  href=\"https://www.ncl.ac.uk/info/accessibility/\"><span>Accessibility</span></a>\r\n</li><li
+  href=\"https://www.ncl.ac.uk/foi/\"><span>Freedom of Information</span></a>\r\n</li>\r\n
+  \               </ul>\r\n            </div>\r\n\r\n            <div class=\"footerColumn\">\r\n
+  \               <ul class=\"footerList\">\r\n                    <li class=\"footerListItem\">\r\n
+  \   <a class=\"footerLink\" href=\"https://www.ncl.ac.uk/info/accessibility/\"><span>Accessibility</span></a>\r\n</li><li
   class=\"footerListItem\">\r\n    <a class=\"footerLink\" href=\"https://www.ncl.ac.uk/foi/publication-scheme/policies/\"><span>Policies
   & Procedures</span></a>\r\n</li><li class=\"footerListItem\">\r\n    <a class=\"footerLink\"
   href=\"https://www.ncl.ac.uk/brand-hub/visual-identity/photography/photographers/\"><span>Photography
